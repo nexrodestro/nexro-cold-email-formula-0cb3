@@ -1,0 +1,8 @@
+Write one reusable fill-in cold-email subject-line formula plus one
+filled example, fewer than 40 words total. Example: something a busy
+stranger would open. Formula: refillable by an outreach team for a
+different recipient or offer. Judged pairwise on practicality,
+specificity and reusability.
+
+main.py writes the entry to argv[1] if given, else /output/entry.txt.
+Two lines: formula, then example.
